@@ -8,7 +8,7 @@
 
 [![Build](https://github.com/arunkmr13/PokeCharge/actions/workflows/build.yml/badge.svg)](https://github.com/arunkmr13/PokeCharge/actions/workflows/build.yml)
 [![Release](https://img.shields.io/github/v/release/arunkmr13/PokeCharge?include_prereleases&sort=semver)](https://github.com/arunkmr13/PokeCharge/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: All rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey.svg)](LICENSE)
 ![Android 15+](https://img.shields.io/badge/Android-15%2B-3DDC84?logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
@@ -27,8 +27,8 @@ Around the clock it shows the weather, your next calendar event, charging power 
 
 It plugs into Android's built-in screen saver setting, so it starts by itself when you plug in. It needs no background service, no root and no battery-optimisation workarounds.
 
-> [!NOTE]
-> Personal fan project, built for and tested on a Pixel 10. Not affiliated with or endorsed by Nintendo, The Pokémon Company or Game Freak.
+> [!IMPORTANT]
+> Unofficial fan project, not affiliated with Nintendo, The Pokémon Company or Game Freak. Pokémon © Nintendo/Creatures Inc./GAME FREAK inc.
 
 ## Features
 
@@ -205,8 +205,12 @@ Issues and pull requests are welcome. Please open an issue before starting a lar
 - Weather from [Open-Meteo](https://open-meteo.com/).
 - [Google Sans Flex](https://fonts.google.com/specimen/Google+Sans+Flex), under the SIL Open Font License (`app/src/main/assets/licenses/`).
 
+## Wear OS
+
+PokéCharge also runs on the Samsung Galaxy Watch 4 (and other Wear OS 4+ watches): a Pokémon watch face for the whole day that turns into the catch screen on the charger, plus a companion app that keeps that screen on while charging. See [wear/README.md](wear/README.md).
+
 ## License
 
-The source code is released under the [MIT License](LICENSE).
+All rights reserved: the [license](LICENSE) grants no rights to reuse PokéCharge's code or design. You can read the code and install the release APKs for personal use. Versions up to v1.0.0 were published under the MIT License, and copies obtained under it keep that license.
 
 Pokémon names, the Poké Ball and related data are trademarks of Nintendo, Creatures Inc. and Game Freak. No sprite files are included in this repository or the APK; the app fetches them from PokeAPI at runtime. This is an unofficial fan project, not affiliated with or endorsed by them.
