@@ -23,14 +23,18 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      # Phone app + watch face + watch sounds (public flavour only; personal clips never reach CI)
       - name: Build
-        run: ./gradlew assembleDebug
+        run: ./gradlew :app:assembleDebug :wear:face:assembleDebug :wear:sounds:assemblePublicDebug
 
-      - name: Upload debug APK
+      - name: Upload debug APKs
         uses: actions/upload-artifact@v4
         with:
           name: PokeCharge-debug
-          path: app/build/outputs/apk/debug/*.apk
+          path: |
+            app/build/outputs/apk/debug/*.apk
+            wear/face/build/outputs/apk/debug/*.apk
+            wear/sounds/build/outputs/apk/public/debug/*.apk
 
       - name: Build release APK
         if: startsWith(github.ref, 'refs/tags/v')
@@ -44,8 +48,10 @@ jobs:
           fi
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
           export POKECHARGE_KEYSTORE="$RUNNER_TEMP/release.jks"
-          ./gradlew assembleRelease
+          ./gradlew :app:assembleRelease :wear:face:assembleRelease :wear:sounds:assemblePublicRelease
           cp app/build/outputs/apk/release/app-release.apk "PokeCharge-${GITHUB_REF_NAME}.apk"
+          cp wear/face/build/outputs/apk/release/face-release.apk "PokeCharge-WatchFace-${GITHUB_REF_NAME}.apk"
+          cp wear/sounds/build/outputs/apk/public/release/sounds-public-release.apk "PokeCharge-WatchSounds-${GITHUB_REF_NAME}.apk"
 
       - name: Publish GitHub release
         if: startsWith(github.ref, 'refs/tags/v')
