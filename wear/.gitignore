@@ -1,0 +1,11 @@
+# Your original Poké Ball PNGs (input to tools/build_face.py)
+/assets-src/
+
+# Your own sound clips for the personal build — never committed
+/sounds/sfx-local/res/raw/*
+!/sounds/sfx-local/res/raw/.gitkeep
+
+# Generator reports
+/build/
+/face/build/
+/sounds/build/
