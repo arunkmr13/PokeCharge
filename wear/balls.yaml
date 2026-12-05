@@ -1,0 +1,50 @@
+# PokéCharge Watch — ball ladder
+# One ball per 5% band (0–4, 5–9 … 95–99), plus the final ball shown at 100%.
+# Order matters: the first entry is 0–4%, the 20th is 95–99%, the 21st is 100%.
+#
+# color: optional ring colour override (#RRGGBB). Leave it out to auto-pick
+#        the strongest colour from the top half of the sprite.
+
+# Folder with your original PNGs (Generation subfolders are fine).
+# Relative paths are resolved from this file. Not committed — see .gitignore.
+source_dir: assets-src/balls
+
+face:
+  canvas: 450          # WFF canvas size; scales to 40 mm (396 px) and 44 mm (450 px)
+  ball_size: 176       # px on the canvas
+  ring_dots: 60        # 3 dots per 5% band
+  ring_radius: 205
+  dot_radius: 4.6
+  unlit_color: "#262626"
+  wiggle_period_s: 3   # one wiggle burst every N seconds
+
+balls:
+  - { name: Poké Ball,     file: 01-Poke-Ball.png }
+  - { name: Great Ball,    file: 02-Great-Ball.png }
+  - { name: Ultra Ball,    file: 03-Ultra-Ball.png }
+  - { name: Safari Ball,   file: 04-Safari-Ball.png,   color: "#7fae4c" }
+  - { name: Fast Ball,     file: 01-Fast-Ball.png }
+  - { name: Friend Ball,   file: 02-Friend-Ball.png }
+  - { name: Love Ball,     file: 05-Love-Ball.png }
+  - { name: Moon Ball,     file: 07-Moon-Ball.png,     color: "#2fb59e" }
+  - { name: Net Ball,      file: 04-Net-Ball.png }
+  - { name: Dive Ball,     file: 01-Dive-Ball.png }
+  - { name: Luxury Ball,   file: 02-Luxury-Ball.png }
+  - { name: Timer Ball,    file: 07-Timer-Ball.png }
+  - { name: Dusk Ball,     file: 02-Dusk-Ball.png }
+  - { name: Quick Ball,    file: 05-Quick-Ball.png }
+  - { name: Heal Ball,     file: 03-Heal-Ball.png }
+  - { name: Dream Ball,    file: 01-Dream-Ball.png,    color: "#b46be6" }
+  - { name: Beast Ball,    file: 01-Beast-Ball.png,    color: "#3b6cf0" }
+  - { name: Origin Ball,   file: 10-Origin-Ball.png }
+  - { name: Koraidon Ball, file: 01-Koraidon-Ball.png, color: "#e2453a" }
+  - { name: Miraidon Ball, file: 02-Miraidon-Ball.png, color: "#f2c230" }
+  - { name: Master Ball,   file: 05-Master-Ball.png,   color: "#a05ce8" }   # 100% — caught
+
+# Everyday face (off the charger): partner ball by time of day.
+# Morning 05–11, day 11–17, evening 17–20, night 20–05. The step ring uses the partner's colour.
+partner:
+  morning: Quick Ball
+  day: Poké Ball
+  evening: Dusk Ball
+  night: Moon Ball
