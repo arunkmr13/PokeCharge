@@ -22,3 +22,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "PokeCharge"
 include(":app")
+
+// Wear OS: charging watch face + optional sounds app (see wear/README.md)
+include(":wear:face")
+include(":wear:sounds")
