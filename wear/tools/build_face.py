@@ -26,6 +26,8 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
 WEAR = Path(__file__).resolve().parent.parent
@@ -40,6 +42,8 @@ COMPANION_RES = WEAR / "sounds" / "src" / "main" / "res"
 BAND = 5  # percent per ball
 BALL_CY = 0.465  # ball centre, as a fraction of the canvas height
 TIME_Y = 72      # below Samsung's charging bolt at the top of the screen
+CLOCK_Y = 92     # everyday face: top of the Poké-style clock
+CLOCK_PX = 160   # render size for the clock glyphs (then scaled into the face)
 
 
 # ---------------------------------------------------------------- sprites ---
@@ -161,6 +165,8 @@ class Face:
         self.f = cfg["face"]
         self.balls = cfg["balls"]
         self.cfg = cfg
+        self.clock_glyphs = {}   # char -> (width, height) in canvas units, set by main()
+        self.clock_h = 96
         self.colors = colors
         self.C = self.f["canvas"]
         self.n = self.f["ring_dots"]
@@ -315,83 +321,106 @@ class Face:
         sys.exit(f"✗ partner ball '{name}' is not in the balls list")
 
     def everyday(self):
-        """Off-charger face: date, big time, 3 editable slots, partner ball by time of day,
-        step ring in the partner's colour, editable bottom slot (next event)."""
+        """Off-charger face: date, Poké-style clock, 3 editable slots, a partner ball that changes
+        every hour, a step ring in the partner's colour, and an editable bottom slot (next event)."""
         C = self.C
         self.open(f'<Group name="everyday" x="0" y="0" width="{C}" height="{C}">')
-        # unlit ring (hidden in Always On)
-        self.open(f'<PartDraw name="steps_unlit" x="0" y="0" width="{C}" height="{C}">')
-        self.o('<Variant mode="AMBIENT" target="alpha" value="0"/>')
-        self.ellipses(range(self.n), self.f["unlit_color"])
-        self.close("</PartDraw>")
+        # unlit ring (hidden in Always On): one dotted circle
+        self.dotted_ring("steps_unlit", self.f["unlit_color"], amb_alpha=0)
 
-        self.text("ev_date", 58, 28, 17, "#9aa0ae", "%s %s %s · %s%%", "MEDIUM",
+        self.text("ev_date", 52, 30, 19, "#9aa0ae", "%s %s %s · %s%%", "MEDIUM",
                   ["[DAY_OF_WEEK_S]", "[DAY]", "[MONTH_S]", "[BATTERY_PERCENT]"])
-        self.open(f'<DigitalClock x="0" y="88" width="{C}" height="112">')
-        self.open(f'<TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER" x="0" y="0" width="{C}" height="112">')
-        self.o('<Variant mode="AMBIENT" target="alpha" value="210"/>')
-        self.o('<Font family="SYNC_TO_DEVICE" size="94" weight="LIGHT" color="#FFF2F3F6"/>')
+        ch = self.clock_h
+        self.open(f'<DigitalClock x="0" y="{CLOCK_Y}" width="{C}" height="{ch}">')
+        self.open(f'<TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER" x="0" y="0" width="{C}" height="{ch}">')
+        self.o('<Variant mode="AMBIENT" target="alpha" value="120"/>')
+        self.o(f'<BitmapFont family="pokeclock" size="{ch}"/>')
         self.close("</TimeText>")
         self.close("</DigitalClock>")
 
-        # partner ball + step ring, chosen by hour
-        P = self.cfg.get("partner", {})
-        slots = [(h0, h1, self.ball_index(n)) for h0, h1, n in
-                 [(5, 11, P.get("morning", "Quick Ball")), (11, 17, P.get("day", "Poké Ball")),
-                  (17, 20, P.get("evening", "Dusk Ball"))]]
-        night = self.ball_index(P.get("night", "Moon Ball"))
+        # partner ball + step ring: a different ball every hour (balls.yaml → partner_hours)
+        hours = self.cfg.get("partner_hours")
+        if not hours or len(hours) != 24:
+            sys.exit("✗ balls.yaml needs partner_hours: a list of 24 ball names (00:00 … 23:00)")
+        idx = [self.ball_index(n) for n in hours]
         H = "[HOUR_0_23]"
+        # two levels (4 blocks of 6 hours) so no Condition holds more than 6 branches
         self.open("<Condition>")
         self.open("<Expressions>")
-        for n, (h0, h1, _) in enumerate(slots):
-            self.o(f'<Expression name="p{n}"><![CDATA[{H} >= {h0} && {H} < {h1}]]></Expression>')
+        for q in range(4):
+            self.o(f'<Expression name="hq{q}"><![CDATA[{H} >= {q * 6} && {H} < {q * 6 + 6}]]></Expression>')
         self.close("</Expressions>")
-        for n, (_, _, i) in enumerate(slots):
-            self.open(f'<Compare expression="p{n}">')
-            self.partner(i)
+        for q in range(4):
+            self.open(f'<Compare expression="hq{q}">')
+            self.open("<Condition>")
+            self.open("<Expressions>")
+            for h in range(q * 6, q * 6 + 6):
+                self.o(f'<Expression name="h{h:02d}"><![CDATA[{H} == {h}]]></Expression>')
+            self.close("</Expressions>")
+            for h in range(q * 6, q * 6 + 6):
+                self.open(f'<Compare expression="h{h:02d}">')
+                self.partner(idx[h], h)
+                self.close("</Compare>")
+            self.open("<Default>")
+            self.partner(idx[q * 6], q * 6)
+            self.close("</Default>")
+            self.close("</Condition>")
             self.close("</Compare>")
         self.open("<Default>")
-        self.partner(night)
+        self.partner(idx[0], 0)
         self.close("</Default>")
         self.close("</Condition>")
 
         self.close("</Group>")
 
+    def dotted_ring(self, name, color, lit_expr=None, amb_alpha=None):
+        """The 60-dot ring as ONE dashed arc (round caps make each dash a dot), so a coloured
+        ring costs one element instead of 60. 0° is 12 o'clock; dots sit at every 6°."""
+        C, r = self.C, self.f["ring_radius"]
+        spacing = 2 * math.pi * r / self.n
+        dot = 2 * self.f["dot_radius"]
+        self.open(f'<PartDraw name="{name}" x="0" y="0" width="{C}" height="{C}">')
+        if amb_alpha is not None:
+            self.o(f'<Variant mode="AMBIENT" target="alpha" value="{amb_alpha}"/>')
+        if lit_expr:
+            self.o(f'<Transform target="alpha" value="{attr(f"({lit_expr}) >= 1 ? 255 : 0")}"/>')
+        end = (self.n - 1) * 360 / self.n + 0.5
+        self.open(f'<Arc centerX="{C / 2}" centerY="{C / 2}" width="{2 * r}" height="{2 * r}" startAngle="0" endAngle="{end}">')
+        if lit_expr:
+            self.o(f'<Transform target="endAngle" value="{attr(f"(floor({lit_expr}) - 1) * {360 / self.n} + 0.5")}"/>')
+        self.o(f'<Stroke color="{argb(color)}" thickness="{dot}" cap="ROUND" dashIntervals="0.01 {spacing - 0.01:.4f}"/>')
+        self.close("</Arc>")
+        self.close("</PartDraw>")
+
     def slots(self):
         """Editable info slots. WFF only allows ComplicationSlot directly under Scene, so their
         content hides itself while charging instead of living inside the off-charger branch."""
-        for n, (cx, default) in enumerate([(108, "SUNRISE_SUNSET"), (225, "STEP_COUNT"), (342, "HEART_RATE")]):
-            self.short_slot(n + 1, cx - 46, 204, 92, 60, default)
-        self.long_slot(4, 95, 378, 260, 32, "NEXT_EVENT")
+        for n, (cx, default) in enumerate([(106, "SUNRISE_SUNSET"), (225, "STEP_COUNT"), (344, "HEART_RATE")]):
+            self.short_slot(n + 1, cx - 52, 196, 104, 72, default)
+        self.long_slot(4, 85, 376, 280, 36, "NEXT_EVENT")
 
-    def partner(self, i: int):
+    def partner(self, i: int, hour: int):
         C, col = self.C, self.colors[i]
-        self.open(f'<Group name="partner_{i:02d}" x="0" y="0" width="{C}" height="{C}">')
-        # step ring: lit dots in the partner's colour
-        self.open(f'<Group name="steps_lit_{i:02d}" x="0" y="0" width="{C}" height="{C}">')
-        self.o('<Variant mode="AMBIENT" target="alpha" value="115"/>')
-        for k in range(self.n):
-            x, y, d = self.dot_xy(k)
-            self.open(f'<PartDraw name="step_{i:02d}_{k:02d}" x="0" y="0" width="{C}" height="{C}">')
-            self.o(f'<Transform target="alpha" value="{attr(f"([STEP_PERCENT] * {self.n} >= {(k + 1) * 100}) ? 255 : 0")}"/>')
-            self.ellipses([k], col)
-            self.close("</PartDraw>")
-        self.close("</Group>")
+        tag = f"h{hour:02d}"
+        self.open(f'<Group name="partner_{tag}" x="0" y="0" width="{C}" height="{C}">')
+        # step ring: lit dots in the partner's colour (dimmed in Always On)
+        steps = f"(([STEP_PERCENT] > 100) ? 100 : [STEP_PERCENT]) * {self.n} / 100"
+        self.dotted_ring(f"steps_lit_{tag}", col, lit_expr=steps, amb_alpha=115)
         # ball with an occasional bob
-        bs, by = 100, 276
+        bs, by = 100, 274
         bx = (C - bs) // 2
         t = "([SECOND_MILLISECOND] % 4)"
         ang = (f"({t} < 2.8) ? 0 : (({t} < 3.04) ? (-8 * ({t} - 2.8) / 0.24) : "
                f"(({t} < 3.28) ? (-8 + 15 * ({t} - 3.04) / 0.24) : "
                f"(({t} < 3.52) ? (7 - 10 * ({t} - 3.28) / 0.24) : (-3 + 3 * ({t} - 3.52) / 0.48))))")
-        self.open(f'<Group name="partner_ball_{i:02d}" x="{bx}" y="{by}" width="{bs}" height="{bs}" pivotX="0.5" pivotY="0.88">')
+        self.open(f'<Group name="partner_ball_{tag}" x="{bx}" y="{by}" width="{bs}" height="{bs}" pivotX="0.5" pivotY="0.88">')
         self.o('<Variant mode="AMBIENT" target="alpha" value="0"/>')
         self.o(f'<Transform target="angle" value="{attr(ang)}"/>')
         self.open(f'<PartImage x="0" y="0" width="{bs}" height="{bs}">')
         self.o(f'<Image resource="ball_{i:02d}"/>')
         self.close("</PartImage>")
         self.close("</Group>")
-        self.open(f'<PartImage name="partner_amb_{i:02d}" x="{bx}" y="{by}" width="{bs}" height="{bs}" alpha="0">')
+        self.open(f'<PartImage name="partner_amb_{tag}" x="{bx}" y="{by}" width="{bs}" height="{bs}" alpha="0">')
         self.o('<Variant mode="AMBIENT" target="alpha" value="255"/>')
         self.o(f'<Image resource="ball_{i:02d}_amb"/>')
         self.close("</PartImage>")
@@ -401,16 +430,16 @@ class Face:
         self.open(f'<ComplicationSlot slotId="{slot}" name="slot_{slot}" x="{x}" y="{y}" width="{w}" height="{h}" '
                   f'supportedTypes="SHORT_TEXT EMPTY" isCustomizable="TRUE">')
         self.o(f'<DefaultProviderPolicy defaultSystemProvider="{default}" defaultSystemProviderType="SHORT_TEXT"/>')
-        self.o(f'<BoundingRoundBox x="0" y="0" width="{w}" height="{h}" cornerRadius="16"/>')
+        self.o(f'<BoundingRoundBox x="0" y="0" width="{w}" height="{h}" cornerRadius="18"/>')
         self.o('<Variant mode="AMBIENT" target="alpha" value="0"/>')
         self.open('<Complication type="SHORT_TEXT">')
         self.hide_while_charging(w, h)
-        self.open(f'<PartImage x="{w // 2 - 11}" y="2" width="22" height="22" tintColor="#FFCFD2DA">')
+        self.open(f'<PartImage x="{w // 2 - 14}" y="2" width="28" height="28" tintColor="#FFCFD2DA">')
         self.o('<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>')
         self.close("</PartImage>")
-        self.open(f'<PartText x="0" y="26" width="{w}" height="24">')
+        self.open(f'<PartText x="0" y="34" width="{w}" height="32">')
         self.open('<Text align="CENTER" ellipsis="TRUE">')
-        self.o('<Font family="SYNC_TO_DEVICE" size="17" weight="SEMI_BOLD" color="#FFF2F3F6"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>')
+        self.o('<Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="#FFF2F3F6"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>')
         self.close("</Text>")
         self.close("</PartText>")
         self.close("</Group>")
@@ -426,14 +455,14 @@ class Face:
         self.open(f'<ComplicationSlot slotId="{slot}" name="slot_{slot}" x="{x}" y="{y}" width="{w}" height="{h}" '
                   f'supportedTypes="LONG_TEXT SHORT_TEXT EMPTY" isCustomizable="TRUE">')
         self.o(f'<DefaultProviderPolicy defaultSystemProvider="{default}" defaultSystemProviderType="LONG_TEXT"/>')
-        self.o(f'<BoundingRoundBox x="0" y="0" width="{w}" height="{h}" cornerRadius="14"/>')
+        self.o(f'<BoundingRoundBox x="0" y="0" width="{w}" height="{h}" cornerRadius="16"/>')
         self.o('<Variant mode="AMBIENT" target="alpha" value="0"/>')
         for typ in ("LONG_TEXT", "SHORT_TEXT"):
             self.open(f'<Complication type="{typ}">')
             self.hide_while_charging(w, h)
-            self.open(f'<PartText x="0" y="4" width="{w}" height="24">')
+            self.open(f'<PartText x="0" y="4" width="{w}" height="28">')
             self.open('<Text align="CENTER" ellipsis="TRUE">')
-            self.o('<Font family="SYNC_TO_DEVICE" size="14" weight="MEDIUM" color="#FFCFD2DA"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>')
+            self.o('<Font family="SYNC_TO_DEVICE" size="17" weight="MEDIUM" color="#FFCFD2DA"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>')
             self.close("</Text>")
             self.close("</PartText>")
             self.close("</Group>")
@@ -448,6 +477,13 @@ class Face:
         self.open(f'<WatchFace width="{C}" height="{C}" clipShape="CIRCLE">')
         self.o('<Metadata key="CLOCK_TYPE" value="DIGITAL"/>')
         self.o('<Metadata key="PREVIEW_TIME" value="10:08:32"/>')
+        self.open("<BitmapFonts>")
+        self.open('<BitmapFont name="pokeclock">')
+        for ch, (w, h) in self.clock_glyphs.items():
+            res = "clk_colon" if ch == ":" else f"clk_{ch}"
+            self.o(f'<Character name="{ch}" resource="{res}" width="{w}" height="{h}"/>')
+        self.close("</BitmapFont>")
+        self.close("</BitmapFonts>")
         self.open('<Scene backgroundColor="#FF000000">')
         self.open(f'<Group name="root" x="0" y="0" width="{C}" height="{C}">')
         self.open("<Condition>")
@@ -519,6 +555,27 @@ def render_preview(cfg, sprites, colors, pct=47) -> Image.Image:
     return im.resize((C, C), Image.LANCZOS)
 
 
+# ------------------------------------------------------------------ clock ---
+
+def write_clock_glyphs(cfg):
+    """Poké-style digits (same look as the phone's clock) as BitmapFont images."""
+    from poke_clock import render
+    ttf = (CFG_PATH.parent / cfg["face"].get("clock_font", "../app/src/main/res/font/google_sans_flex.ttf")).resolve()
+    if not ttf.is_file():
+        sys.exit(f"✗ clock font not found: {ttf}")
+    target_h = cfg["face"].get("clock_height", 96)
+    glyphs = render(str(ttf), CLOCK_PX)
+    for old in DRAWABLE.glob("clk_*.webp"):
+        old.unlink()
+    sizes = {}
+    for ch, im in glyphs.items():
+        scale = target_h / im.height
+        name = "clk_colon" if ch == ":" else f"clk_{ch}"
+        im.save(DRAWABLE / f"{name}.webp", "WEBP", quality=92, alpha_quality=100, method=6)
+        sizes[ch] = (round(im.width * scale), target_h)
+    return sizes, target_h
+
+
 # -------------------------------------------------------------- companion ---
 
 def write_companion(balls, sprites, colors):
@@ -580,7 +637,9 @@ def main():
     write_companion(balls, sprites, colors)
     make_star().save(DRAWABLE / "star.webp", "WEBP", lossless=True)
     render_preview(cfg, sprites, colors).save(DRAWABLE / "preview.webp", "WEBP", quality=92)
-    (RAW / "watchface.xml").write_text(Face(cfg, colors).build(), encoding="utf-8")
+    face = Face(cfg, colors)
+    face.clock_glyphs, face.clock_h = write_clock_glyphs(cfg)
+    (RAW / "watchface.xml").write_text(face.build(), encoding="utf-8")
     (BUILD / "ring_colors.json").write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
 
     total = sum(p.stat().st_size for p in DRAWABLE.glob("*.webp"))

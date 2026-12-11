@@ -12,8 +12,8 @@ android {
         applicationId = "dev.arun.chargecatch.watchface"
         minSdk = 33          // Wear OS 4+, first release with Watch Face Format
         targetSdk = 36
-        versionCode = 4
-        versionName = "1.1.0"
+        versionCode = 5
+        versionName = "1.2.0"
     }
 
     // Same PokéCharge release key as the phone app (from the repository secrets in CI).

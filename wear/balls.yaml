@@ -17,6 +17,8 @@ face:
   dot_radius: 4.6
   unlit_color: "#262626"
   wiggle_period_s: 3   # one wiggle burst every N seconds
+  clock_font: ../app/src/main/res/font/google_sans_flex.ttf   # same font as the phone's Poké clock
+  clock_height: 86     # px on the canvas
 
 balls:
   - { name: Poké Ball,     file: 01-Poke-Ball.png }
@@ -41,10 +43,30 @@ balls:
   - { name: Miraidon Ball, file: 02-Miraidon-Ball.png, color: "#f2c230" }
   - { name: Master Ball,   file: 05-Master-Ball.png,   color: "#a05ce8" }   # 100% — caught
 
-# Everyday face (off the charger): partner ball by time of day.
-# Morning 05–11, day 11–17, evening 17–20, night 20–05. The step ring uses the partner's colour.
-partner:
-  morning: Quick Ball
-  day: Poké Ball
-  evening: Dusk Ball
-  night: Moon Ball
+# Everyday face (off the charger): a different partner ball every hour.
+# One ball name per hour, 00:00 → 23:00. The step ring uses the partner's colour.
+partner_hours:
+  - Master Ball     # 00
+  - Moon Ball       # 01
+  - Dream Ball      # 02
+  - Origin Ball     # 03
+  - Beast Ball      # 04
+  - Quick Ball      # 05
+  - Timer Ball      # 06
+  - Fast Ball       # 07
+  - Great Ball      # 08
+  - Ultra Ball      # 09
+  - Net Ball        # 10
+  - Dive Ball       # 11
+  - Poké Ball       # 12
+  - Safari Ball     # 13
+  - Friend Ball     # 14
+  - Luxury Ball     # 15
+  - Heal Ball       # 16
+  - Love Ball       # 17
+  - Koraidon Ball   # 18
+  - Miraidon Ball   # 19
+  - Dusk Ball       # 20
+  - Moon Ball       # 21
+  - Dream Ball      # 22
+  - Origin Ball     # 23
