@@ -3,6 +3,21 @@
 <WatchFace width="450" height="450" clipShape="CIRCLE">
   <Metadata key="CLOCK_TYPE" value="DIGITAL"/>
   <Metadata key="PREVIEW_TIME" value="10:08:32"/>
+  <BitmapFonts>
+    <BitmapFont name="pokeclock">
+      <Character name="0" resource="clk_0" width="76" height="86"/>
+      <Character name="1" resource="clk_1" width="60" height="86"/>
+      <Character name="2" resource="clk_2" width="72" height="86"/>
+      <Character name="3" resource="clk_3" width="71" height="86"/>
+      <Character name="4" resource="clk_4" width="77" height="86"/>
+      <Character name="5" resource="clk_5" width="71" height="86"/>
+      <Character name="6" resource="clk_6" width="73" height="86"/>
+      <Character name="7" resource="clk_7" width="69" height="86"/>
+      <Character name="8" resource="clk_8" width="75" height="86"/>
+      <Character name="9" resource="clk_9" width="73" height="86"/>
+      <Character name=":" resource="clk_colon" width="22" height="86"/>
+    </BitmapFont>
+  </BitmapFonts>
   <Scene backgroundColor="#FF000000">
     <Group name="root" x="0" y="0" width="450" height="450">
       <Condition>
@@ -3854,1713 +3869,740 @@
           <Group name="everyday" x="0" y="0" width="450" height="450">
             <PartDraw name="steps_unlit" x="0" y="0" width="450" height="450">
               <Variant mode="AMBIENT" target="alpha" value="0"/>
-              <Ellipse x="220.4" y="15.4" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="241.8" y="16.5" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="263.0" y="19.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="283.7" y="25.4" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="303.8" y="33.1" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="322.9" y="42.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="340.9" y="54.6" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="357.6" y="68.1" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="372.7" y="83.2" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="386.2" y="99.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="397.9" y="117.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="407.7" y="137.0" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="415.4" y="157.1" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="420.9" y="177.8" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="424.3" y="199.0" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="425.4" y="220.4" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="424.3" y="241.8" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="420.9" y="263.0" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="415.4" y="283.7" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="407.7" y="303.8" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="397.9" y="322.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="386.2" y="340.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="372.7" y="357.6" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="357.6" y="372.7" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="340.9" y="386.2" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="322.9" y="397.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="303.8" y="407.7" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="283.7" y="415.4" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="263.0" y="420.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="241.8" y="424.3" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="220.4" y="425.4" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="199.0" y="424.3" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="177.8" y="420.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="157.1" y="415.4" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="137.0" y="407.7" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="117.9" y="397.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="99.9" y="386.2" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="83.2" y="372.7" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="68.1" y="357.6" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="54.6" y="340.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="42.9" y="322.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="33.1" y="303.8" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="25.4" y="283.7" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="19.9" y="263.0" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="16.5" y="241.8" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="15.4" y="220.4" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="16.5" y="199.0" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="19.9" y="177.8" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="25.4" y="157.1" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="33.1" y="137.0" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="42.9" y="117.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="54.6" y="99.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="68.1" y="83.2" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="83.2" y="68.1" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="99.9" y="54.6" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="117.9" y="42.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="137.0" y="33.1" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="157.1" y="25.4" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="177.8" y="19.9" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
-              <Ellipse x="199.0" y="16.5" width="9.2" height="9.2">
-                <Fill color="#FF262626"/>
-              </Ellipse>
+              <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                <Stroke color="#FF262626" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+              </Arc>
             </PartDraw>
-            <PartText name="ev_date" x="0" y="58" width="450" height="28">
+            <PartText name="ev_date" x="0" y="52" width="450" height="30">
               <Text align="CENTER">
-                <Font family="SYNC_TO_DEVICE" size="17" weight="MEDIUM" color="#FF9AA0AE"><Template>%s %s %s · %s%%<Parameter expression="[DAY_OF_WEEK_S]"/><Parameter expression="[DAY]"/><Parameter expression="[MONTH_S]"/><Parameter expression="[BATTERY_PERCENT]"/></Template></Font>
+                <Font family="SYNC_TO_DEVICE" size="19" weight="MEDIUM" color="#FF9AA0AE"><Template>%s %s %s · %s%%<Parameter expression="[DAY_OF_WEEK_S]"/><Parameter expression="[DAY]"/><Parameter expression="[MONTH_S]"/><Parameter expression="[BATTERY_PERCENT]"/></Template></Font>
               </Text>
             </PartText>
-            <DigitalClock x="0" y="88" width="450" height="112">
-              <TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER" x="0" y="0" width="450" height="112">
-                <Variant mode="AMBIENT" target="alpha" value="210"/>
-                <Font family="SYNC_TO_DEVICE" size="94" weight="LIGHT" color="#FFF2F3F6"/>
+            <DigitalClock x="0" y="92" width="450" height="86">
+              <TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER" x="0" y="0" width="450" height="86">
+                <Variant mode="AMBIENT" target="alpha" value="120"/>
+                <BitmapFont family="pokeclock" size="86"/>
               </TimeText>
             </DigitalClock>
             <Condition>
               <Expressions>
-                <Expression name="p0"><![CDATA[[HOUR_0_23] >= 5 && [HOUR_0_23] < 11]]></Expression>
-                <Expression name="p1"><![CDATA[[HOUR_0_23] >= 11 && [HOUR_0_23] < 17]]></Expression>
-                <Expression name="p2"><![CDATA[[HOUR_0_23] >= 17 && [HOUR_0_23] < 20]]></Expression>
+                <Expression name="hq0"><![CDATA[[HOUR_0_23] >= 0 && [HOUR_0_23] < 6]]></Expression>
+                <Expression name="hq1"><![CDATA[[HOUR_0_23] >= 6 && [HOUR_0_23] < 12]]></Expression>
+                <Expression name="hq2"><![CDATA[[HOUR_0_23] >= 12 && [HOUR_0_23] < 18]]></Expression>
+                <Expression name="hq3"><![CDATA[[HOUR_0_23] >= 18 && [HOUR_0_23] < 24]]></Expression>
               </Expressions>
-              <Compare expression="p0">
-                <Group name="partner_13" x="0" y="0" width="450" height="450">
-                  <Group name="steps_lit_13" x="0" y="0" width="450" height="450">
-                    <Variant mode="AMBIENT" target="alpha" value="115"/>
-                    <PartDraw name="step_13_00" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 100) ? 255 : 0"/>
-                      <Ellipse x="220.4" y="15.4" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_01" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 200) ? 255 : 0"/>
-                      <Ellipse x="241.8" y="16.5" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_02" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 300) ? 255 : 0"/>
-                      <Ellipse x="263.0" y="19.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_03" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 400) ? 255 : 0"/>
-                      <Ellipse x="283.7" y="25.4" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_04" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 500) ? 255 : 0"/>
-                      <Ellipse x="303.8" y="33.1" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_05" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 600) ? 255 : 0"/>
-                      <Ellipse x="322.9" y="42.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_06" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 700) ? 255 : 0"/>
-                      <Ellipse x="340.9" y="54.6" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_07" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 800) ? 255 : 0"/>
-                      <Ellipse x="357.6" y="68.1" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_08" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 900) ? 255 : 0"/>
-                      <Ellipse x="372.7" y="83.2" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_09" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1000) ? 255 : 0"/>
-                      <Ellipse x="386.2" y="99.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_10" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1100) ? 255 : 0"/>
-                      <Ellipse x="397.9" y="117.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_11" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1200) ? 255 : 0"/>
-                      <Ellipse x="407.7" y="137.0" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_12" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1300) ? 255 : 0"/>
-                      <Ellipse x="415.4" y="157.1" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_13" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1400) ? 255 : 0"/>
-                      <Ellipse x="420.9" y="177.8" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_14" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1500) ? 255 : 0"/>
-                      <Ellipse x="424.3" y="199.0" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_15" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1600) ? 255 : 0"/>
-                      <Ellipse x="425.4" y="220.4" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_16" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1700) ? 255 : 0"/>
-                      <Ellipse x="424.3" y="241.8" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_17" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1800) ? 255 : 0"/>
-                      <Ellipse x="420.9" y="263.0" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_18" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1900) ? 255 : 0"/>
-                      <Ellipse x="415.4" y="283.7" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_19" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2000) ? 255 : 0"/>
-                      <Ellipse x="407.7" y="303.8" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_20" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2100) ? 255 : 0"/>
-                      <Ellipse x="397.9" y="322.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_21" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2200) ? 255 : 0"/>
-                      <Ellipse x="386.2" y="340.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_22" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2300) ? 255 : 0"/>
-                      <Ellipse x="372.7" y="357.6" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_23" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2400) ? 255 : 0"/>
-                      <Ellipse x="357.6" y="372.7" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_24" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2500) ? 255 : 0"/>
-                      <Ellipse x="340.9" y="386.2" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_25" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2600) ? 255 : 0"/>
-                      <Ellipse x="322.9" y="397.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_26" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2700) ? 255 : 0"/>
-                      <Ellipse x="303.8" y="407.7" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_27" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2800) ? 255 : 0"/>
-                      <Ellipse x="283.7" y="415.4" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_28" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2900) ? 255 : 0"/>
-                      <Ellipse x="263.0" y="420.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_29" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3000) ? 255 : 0"/>
-                      <Ellipse x="241.8" y="424.3" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_30" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3100) ? 255 : 0"/>
-                      <Ellipse x="220.4" y="425.4" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_31" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3200) ? 255 : 0"/>
-                      <Ellipse x="199.0" y="424.3" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_32" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3300) ? 255 : 0"/>
-                      <Ellipse x="177.8" y="420.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_33" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3400) ? 255 : 0"/>
-                      <Ellipse x="157.1" y="415.4" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_34" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3500) ? 255 : 0"/>
-                      <Ellipse x="137.0" y="407.7" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_35" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3600) ? 255 : 0"/>
-                      <Ellipse x="117.9" y="397.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_36" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3700) ? 255 : 0"/>
-                      <Ellipse x="99.9" y="386.2" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_37" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3800) ? 255 : 0"/>
-                      <Ellipse x="83.2" y="372.7" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_38" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3900) ? 255 : 0"/>
-                      <Ellipse x="68.1" y="357.6" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_39" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4000) ? 255 : 0"/>
-                      <Ellipse x="54.6" y="340.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_40" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4100) ? 255 : 0"/>
-                      <Ellipse x="42.9" y="322.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_41" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4200) ? 255 : 0"/>
-                      <Ellipse x="33.1" y="303.8" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_42" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4300) ? 255 : 0"/>
-                      <Ellipse x="25.4" y="283.7" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_43" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4400) ? 255 : 0"/>
-                      <Ellipse x="19.9" y="263.0" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_44" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4500) ? 255 : 0"/>
-                      <Ellipse x="16.5" y="241.8" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_45" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4600) ? 255 : 0"/>
-                      <Ellipse x="15.4" y="220.4" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_46" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4700) ? 255 : 0"/>
-                      <Ellipse x="16.5" y="199.0" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_47" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4800) ? 255 : 0"/>
-                      <Ellipse x="19.9" y="177.8" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_48" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4900) ? 255 : 0"/>
-                      <Ellipse x="25.4" y="157.1" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_49" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5000) ? 255 : 0"/>
-                      <Ellipse x="33.1" y="137.0" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_50" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5100) ? 255 : 0"/>
-                      <Ellipse x="42.9" y="117.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_51" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5200) ? 255 : 0"/>
-                      <Ellipse x="54.6" y="99.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_52" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5300) ? 255 : 0"/>
-                      <Ellipse x="68.1" y="83.2" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_53" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5400) ? 255 : 0"/>
-                      <Ellipse x="83.2" y="68.1" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_54" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5500) ? 255 : 0"/>
-                      <Ellipse x="99.9" y="54.6" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_55" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5600) ? 255 : 0"/>
-                      <Ellipse x="117.9" y="42.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_56" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5700) ? 255 : 0"/>
-                      <Ellipse x="137.0" y="33.1" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_57" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5800) ? 255 : 0"/>
-                      <Ellipse x="157.1" y="25.4" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_58" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5900) ? 255 : 0"/>
-                      <Ellipse x="177.8" y="19.9" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_13_59" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 6000) ? 255 : 0"/>
-                      <Ellipse x="199.0" y="16.5" width="9.2" height="9.2">
-                        <Fill color="#FFE5D43D"/>
-                      </Ellipse>
-                    </PartDraw>
-                  </Group>
-                  <Group name="partner_ball_13" x="175" y="276" width="100" height="100" pivotX="0.5" pivotY="0.88">
-                    <Variant mode="AMBIENT" target="alpha" value="0"/>
-                    <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
-                    <PartImage x="0" y="0" width="100" height="100">
-                      <Image resource="ball_13"/>
-                    </PartImage>
-                  </Group>
-                  <PartImage name="partner_amb_13" x="175" y="276" width="100" height="100" alpha="0">
-                    <Variant mode="AMBIENT" target="alpha" value="255"/>
-                    <Image resource="ball_13_amb"/>
-                  </PartImage>
-                </Group>
+              <Compare expression="hq0">
+                <Condition>
+                  <Expressions>
+                    <Expression name="h00"><![CDATA[[HOUR_0_23] == 0]]></Expression>
+                    <Expression name="h01"><![CDATA[[HOUR_0_23] == 1]]></Expression>
+                    <Expression name="h02"><![CDATA[[HOUR_0_23] == 2]]></Expression>
+                    <Expression name="h03"><![CDATA[[HOUR_0_23] == 3]]></Expression>
+                    <Expression name="h04"><![CDATA[[HOUR_0_23] == 4]]></Expression>
+                    <Expression name="h05"><![CDATA[[HOUR_0_23] == 5]]></Expression>
+                  </Expressions>
+                  <Compare expression="h00">
+                    <Group name="partner_h00" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h00" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFA05CE8" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h00" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_20"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h00" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_20_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h01">
+                    <Group name="partner_h01" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h01" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF2FB59E" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h01" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_07"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h01" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_07_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h02">
+                    <Group name="partner_h02" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h02" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFB46BE6" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h02" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_15"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h02" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_15_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h03">
+                    <Group name="partner_h03" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h03" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF6AA8E0" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h03" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_17"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h03" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_17_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h04">
+                    <Group name="partner_h04" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h04" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF3B6CF0" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h04" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_16"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h04" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_16_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h05">
+                    <Group name="partner_h05" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h05" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFE5D43D" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h05" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_13"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h05" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_13_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Default>
+                    <Group name="partner_h00" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h00" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFA05CE8" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h00" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_20"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h00" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_20_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Default>
+                </Condition>
               </Compare>
-              <Compare expression="p1">
-                <Group name="partner_00" x="0" y="0" width="450" height="450">
-                  <Group name="steps_lit_00" x="0" y="0" width="450" height="450">
-                    <Variant mode="AMBIENT" target="alpha" value="115"/>
-                    <PartDraw name="step_00_00" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 100) ? 255 : 0"/>
-                      <Ellipse x="220.4" y="15.4" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_01" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 200) ? 255 : 0"/>
-                      <Ellipse x="241.8" y="16.5" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_02" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 300) ? 255 : 0"/>
-                      <Ellipse x="263.0" y="19.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_03" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 400) ? 255 : 0"/>
-                      <Ellipse x="283.7" y="25.4" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_04" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 500) ? 255 : 0"/>
-                      <Ellipse x="303.8" y="33.1" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_05" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 600) ? 255 : 0"/>
-                      <Ellipse x="322.9" y="42.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_06" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 700) ? 255 : 0"/>
-                      <Ellipse x="340.9" y="54.6" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_07" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 800) ? 255 : 0"/>
-                      <Ellipse x="357.6" y="68.1" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_08" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 900) ? 255 : 0"/>
-                      <Ellipse x="372.7" y="83.2" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_09" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1000) ? 255 : 0"/>
-                      <Ellipse x="386.2" y="99.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_10" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1100) ? 255 : 0"/>
-                      <Ellipse x="397.9" y="117.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_11" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1200) ? 255 : 0"/>
-                      <Ellipse x="407.7" y="137.0" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_12" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1300) ? 255 : 0"/>
-                      <Ellipse x="415.4" y="157.1" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_13" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1400) ? 255 : 0"/>
-                      <Ellipse x="420.9" y="177.8" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_14" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1500) ? 255 : 0"/>
-                      <Ellipse x="424.3" y="199.0" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_15" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1600) ? 255 : 0"/>
-                      <Ellipse x="425.4" y="220.4" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_16" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1700) ? 255 : 0"/>
-                      <Ellipse x="424.3" y="241.8" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_17" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1800) ? 255 : 0"/>
-                      <Ellipse x="420.9" y="263.0" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_18" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1900) ? 255 : 0"/>
-                      <Ellipse x="415.4" y="283.7" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_19" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2000) ? 255 : 0"/>
-                      <Ellipse x="407.7" y="303.8" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_20" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2100) ? 255 : 0"/>
-                      <Ellipse x="397.9" y="322.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_21" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2200) ? 255 : 0"/>
-                      <Ellipse x="386.2" y="340.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_22" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2300) ? 255 : 0"/>
-                      <Ellipse x="372.7" y="357.6" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_23" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2400) ? 255 : 0"/>
-                      <Ellipse x="357.6" y="372.7" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_24" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2500) ? 255 : 0"/>
-                      <Ellipse x="340.9" y="386.2" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_25" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2600) ? 255 : 0"/>
-                      <Ellipse x="322.9" y="397.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_26" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2700) ? 255 : 0"/>
-                      <Ellipse x="303.8" y="407.7" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_27" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2800) ? 255 : 0"/>
-                      <Ellipse x="283.7" y="415.4" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_28" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2900) ? 255 : 0"/>
-                      <Ellipse x="263.0" y="420.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_29" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3000) ? 255 : 0"/>
-                      <Ellipse x="241.8" y="424.3" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_30" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3100) ? 255 : 0"/>
-                      <Ellipse x="220.4" y="425.4" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_31" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3200) ? 255 : 0"/>
-                      <Ellipse x="199.0" y="424.3" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_32" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3300) ? 255 : 0"/>
-                      <Ellipse x="177.8" y="420.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_33" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3400) ? 255 : 0"/>
-                      <Ellipse x="157.1" y="415.4" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_34" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3500) ? 255 : 0"/>
-                      <Ellipse x="137.0" y="407.7" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_35" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3600) ? 255 : 0"/>
-                      <Ellipse x="117.9" y="397.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_36" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3700) ? 255 : 0"/>
-                      <Ellipse x="99.9" y="386.2" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_37" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3800) ? 255 : 0"/>
-                      <Ellipse x="83.2" y="372.7" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_38" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3900) ? 255 : 0"/>
-                      <Ellipse x="68.1" y="357.6" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_39" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4000) ? 255 : 0"/>
-                      <Ellipse x="54.6" y="340.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_40" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4100) ? 255 : 0"/>
-                      <Ellipse x="42.9" y="322.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_41" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4200) ? 255 : 0"/>
-                      <Ellipse x="33.1" y="303.8" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_42" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4300) ? 255 : 0"/>
-                      <Ellipse x="25.4" y="283.7" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_43" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4400) ? 255 : 0"/>
-                      <Ellipse x="19.9" y="263.0" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_44" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4500) ? 255 : 0"/>
-                      <Ellipse x="16.5" y="241.8" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_45" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4600) ? 255 : 0"/>
-                      <Ellipse x="15.4" y="220.4" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_46" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4700) ? 255 : 0"/>
-                      <Ellipse x="16.5" y="199.0" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_47" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4800) ? 255 : 0"/>
-                      <Ellipse x="19.9" y="177.8" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_48" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4900) ? 255 : 0"/>
-                      <Ellipse x="25.4" y="157.1" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_49" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5000) ? 255 : 0"/>
-                      <Ellipse x="33.1" y="137.0" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_50" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5100) ? 255 : 0"/>
-                      <Ellipse x="42.9" y="117.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_51" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5200) ? 255 : 0"/>
-                      <Ellipse x="54.6" y="99.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_52" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5300) ? 255 : 0"/>
-                      <Ellipse x="68.1" y="83.2" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_53" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5400) ? 255 : 0"/>
-                      <Ellipse x="83.2" y="68.1" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_54" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5500) ? 255 : 0"/>
-                      <Ellipse x="99.9" y="54.6" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_55" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5600) ? 255 : 0"/>
-                      <Ellipse x="117.9" y="42.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_56" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5700) ? 255 : 0"/>
-                      <Ellipse x="137.0" y="33.1" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_57" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5800) ? 255 : 0"/>
-                      <Ellipse x="157.1" y="25.4" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_58" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5900) ? 255 : 0"/>
-                      <Ellipse x="177.8" y="19.9" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_00_59" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 6000) ? 255 : 0"/>
-                      <Ellipse x="199.0" y="16.5" width="9.2" height="9.2">
-                        <Fill color="#FFEC4741"/>
-                      </Ellipse>
-                    </PartDraw>
-                  </Group>
-                  <Group name="partner_ball_00" x="175" y="276" width="100" height="100" pivotX="0.5" pivotY="0.88">
-                    <Variant mode="AMBIENT" target="alpha" value="0"/>
-                    <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
-                    <PartImage x="0" y="0" width="100" height="100">
-                      <Image resource="ball_00"/>
-                    </PartImage>
-                  </Group>
-                  <PartImage name="partner_amb_00" x="175" y="276" width="100" height="100" alpha="0">
-                    <Variant mode="AMBIENT" target="alpha" value="255"/>
-                    <Image resource="ball_00_amb"/>
-                  </PartImage>
-                </Group>
+              <Compare expression="hq1">
+                <Condition>
+                  <Expressions>
+                    <Expression name="h06"><![CDATA[[HOUR_0_23] == 6]]></Expression>
+                    <Expression name="h07"><![CDATA[[HOUR_0_23] == 7]]></Expression>
+                    <Expression name="h08"><![CDATA[[HOUR_0_23] == 8]]></Expression>
+                    <Expression name="h09"><![CDATA[[HOUR_0_23] == 9]]></Expression>
+                    <Expression name="h10"><![CDATA[[HOUR_0_23] == 10]]></Expression>
+                    <Expression name="h11"><![CDATA[[HOUR_0_23] == 11]]></Expression>
+                  </Expressions>
+                  <Compare expression="h06">
+                    <Group name="partner_h06" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h06" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFDD4432" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h06" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_11"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h06" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_11_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h07">
+                    <Group name="partner_h07" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h07" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFE36949" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h07" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_04"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h07" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_04_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h08">
+                    <Group name="partner_h08" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h08" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF2485DB" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h08" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_01"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h08" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_01_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h09">
+                    <Group name="partner_h09" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h09" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFF6CA2D" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h09" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_02"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h09" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_02_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h10">
+                    <Group name="partner_h10" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h10" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF1ABBD1" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h10" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_08"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h10" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_08_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h11">
+                    <Group name="partner_h11" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h11" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF3D92DE" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h11" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_09"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h11" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_09_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Default>
+                    <Group name="partner_h06" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h06" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFDD4432" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h06" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_11"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h06" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_11_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Default>
+                </Condition>
               </Compare>
-              <Compare expression="p2">
-                <Group name="partner_12" x="0" y="0" width="450" height="450">
-                  <Group name="steps_lit_12" x="0" y="0" width="450" height="450">
-                    <Variant mode="AMBIENT" target="alpha" value="115"/>
-                    <PartDraw name="step_12_00" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 100) ? 255 : 0"/>
-                      <Ellipse x="220.4" y="15.4" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_01" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 200) ? 255 : 0"/>
-                      <Ellipse x="241.8" y="16.5" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_02" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 300) ? 255 : 0"/>
-                      <Ellipse x="263.0" y="19.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_03" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 400) ? 255 : 0"/>
-                      <Ellipse x="283.7" y="25.4" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_04" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 500) ? 255 : 0"/>
-                      <Ellipse x="303.8" y="33.1" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_05" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 600) ? 255 : 0"/>
-                      <Ellipse x="322.9" y="42.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_06" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 700) ? 255 : 0"/>
-                      <Ellipse x="340.9" y="54.6" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_07" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 800) ? 255 : 0"/>
-                      <Ellipse x="357.6" y="68.1" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_08" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 900) ? 255 : 0"/>
-                      <Ellipse x="372.7" y="83.2" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_09" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1000) ? 255 : 0"/>
-                      <Ellipse x="386.2" y="99.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_10" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1100) ? 255 : 0"/>
-                      <Ellipse x="397.9" y="117.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_11" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1200) ? 255 : 0"/>
-                      <Ellipse x="407.7" y="137.0" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_12" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1300) ? 255 : 0"/>
-                      <Ellipse x="415.4" y="157.1" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_13" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1400) ? 255 : 0"/>
-                      <Ellipse x="420.9" y="177.8" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_14" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1500) ? 255 : 0"/>
-                      <Ellipse x="424.3" y="199.0" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_15" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1600) ? 255 : 0"/>
-                      <Ellipse x="425.4" y="220.4" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_16" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1700) ? 255 : 0"/>
-                      <Ellipse x="424.3" y="241.8" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_17" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1800) ? 255 : 0"/>
-                      <Ellipse x="420.9" y="263.0" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_18" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1900) ? 255 : 0"/>
-                      <Ellipse x="415.4" y="283.7" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_19" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2000) ? 255 : 0"/>
-                      <Ellipse x="407.7" y="303.8" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_20" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2100) ? 255 : 0"/>
-                      <Ellipse x="397.9" y="322.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_21" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2200) ? 255 : 0"/>
-                      <Ellipse x="386.2" y="340.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_22" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2300) ? 255 : 0"/>
-                      <Ellipse x="372.7" y="357.6" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_23" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2400) ? 255 : 0"/>
-                      <Ellipse x="357.6" y="372.7" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_24" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2500) ? 255 : 0"/>
-                      <Ellipse x="340.9" y="386.2" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_25" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2600) ? 255 : 0"/>
-                      <Ellipse x="322.9" y="397.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_26" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2700) ? 255 : 0"/>
-                      <Ellipse x="303.8" y="407.7" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_27" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2800) ? 255 : 0"/>
-                      <Ellipse x="283.7" y="415.4" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_28" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2900) ? 255 : 0"/>
-                      <Ellipse x="263.0" y="420.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_29" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3000) ? 255 : 0"/>
-                      <Ellipse x="241.8" y="424.3" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_30" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3100) ? 255 : 0"/>
-                      <Ellipse x="220.4" y="425.4" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_31" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3200) ? 255 : 0"/>
-                      <Ellipse x="199.0" y="424.3" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_32" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3300) ? 255 : 0"/>
-                      <Ellipse x="177.8" y="420.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_33" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3400) ? 255 : 0"/>
-                      <Ellipse x="157.1" y="415.4" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_34" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3500) ? 255 : 0"/>
-                      <Ellipse x="137.0" y="407.7" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_35" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3600) ? 255 : 0"/>
-                      <Ellipse x="117.9" y="397.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_36" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3700) ? 255 : 0"/>
-                      <Ellipse x="99.9" y="386.2" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_37" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3800) ? 255 : 0"/>
-                      <Ellipse x="83.2" y="372.7" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_38" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3900) ? 255 : 0"/>
-                      <Ellipse x="68.1" y="357.6" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_39" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4000) ? 255 : 0"/>
-                      <Ellipse x="54.6" y="340.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_40" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4100) ? 255 : 0"/>
-                      <Ellipse x="42.9" y="322.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_41" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4200) ? 255 : 0"/>
-                      <Ellipse x="33.1" y="303.8" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_42" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4300) ? 255 : 0"/>
-                      <Ellipse x="25.4" y="283.7" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_43" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4400) ? 255 : 0"/>
-                      <Ellipse x="19.9" y="263.0" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_44" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4500) ? 255 : 0"/>
-                      <Ellipse x="16.5" y="241.8" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_45" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4600) ? 255 : 0"/>
-                      <Ellipse x="15.4" y="220.4" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_46" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4700) ? 255 : 0"/>
-                      <Ellipse x="16.5" y="199.0" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_47" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4800) ? 255 : 0"/>
-                      <Ellipse x="19.9" y="177.8" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_48" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4900) ? 255 : 0"/>
-                      <Ellipse x="25.4" y="157.1" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_49" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5000) ? 255 : 0"/>
-                      <Ellipse x="33.1" y="137.0" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_50" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5100) ? 255 : 0"/>
-                      <Ellipse x="42.9" y="117.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_51" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5200) ? 255 : 0"/>
-                      <Ellipse x="54.6" y="99.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_52" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5300) ? 255 : 0"/>
-                      <Ellipse x="68.1" y="83.2" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_53" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5400) ? 255 : 0"/>
-                      <Ellipse x="83.2" y="68.1" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_54" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5500) ? 255 : 0"/>
-                      <Ellipse x="99.9" y="54.6" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_55" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5600) ? 255 : 0"/>
-                      <Ellipse x="117.9" y="42.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_56" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5700) ? 255 : 0"/>
-                      <Ellipse x="137.0" y="33.1" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_57" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5800) ? 255 : 0"/>
-                      <Ellipse x="157.1" y="25.4" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_58" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5900) ? 255 : 0"/>
-                      <Ellipse x="177.8" y="19.9" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_12_59" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 6000) ? 255 : 0"/>
-                      <Ellipse x="199.0" y="16.5" width="9.2" height="9.2">
-                        <Fill color="#FF6FD146"/>
-                      </Ellipse>
-                    </PartDraw>
-                  </Group>
-                  <Group name="partner_ball_12" x="175" y="276" width="100" height="100" pivotX="0.5" pivotY="0.88">
-                    <Variant mode="AMBIENT" target="alpha" value="0"/>
-                    <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
-                    <PartImage x="0" y="0" width="100" height="100">
-                      <Image resource="ball_12"/>
-                    </PartImage>
-                  </Group>
-                  <PartImage name="partner_amb_12" x="175" y="276" width="100" height="100" alpha="0">
-                    <Variant mode="AMBIENT" target="alpha" value="255"/>
-                    <Image resource="ball_12_amb"/>
-                  </PartImage>
-                </Group>
+              <Compare expression="hq2">
+                <Condition>
+                  <Expressions>
+                    <Expression name="h12"><![CDATA[[HOUR_0_23] == 12]]></Expression>
+                    <Expression name="h13"><![CDATA[[HOUR_0_23] == 13]]></Expression>
+                    <Expression name="h14"><![CDATA[[HOUR_0_23] == 14]]></Expression>
+                    <Expression name="h15"><![CDATA[[HOUR_0_23] == 15]]></Expression>
+                    <Expression name="h16"><![CDATA[[HOUR_0_23] == 16]]></Expression>
+                    <Expression name="h17"><![CDATA[[HOUR_0_23] == 17]]></Expression>
+                  </Expressions>
+                  <Compare expression="h12">
+                    <Group name="partner_h12" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h12" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFEC4741" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h12" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_00"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h12" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_00_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h13">
+                    <Group name="partner_h13" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h13" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF7FAE4C" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h13" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_03"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h13" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_03_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h14">
+                    <Group name="partner_h14" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h14" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF54D146" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h14" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_05"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h14" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_05_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h15">
+                    <Group name="partner_h15" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h15" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFE8BF3B" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h15" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_10"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h15" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_10_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h16">
+                    <Group name="partner_h16" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h16" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFEE77BE" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h16" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_14"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h16" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_14_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h17">
+                    <Group name="partner_h17" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h17" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFE0518A" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h17" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_06"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h17" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_06_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Default>
+                    <Group name="partner_h12" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h12" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFEC4741" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h12" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_00"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h12" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_00_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Default>
+                </Condition>
+              </Compare>
+              <Compare expression="hq3">
+                <Condition>
+                  <Expressions>
+                    <Expression name="h18"><![CDATA[[HOUR_0_23] == 18]]></Expression>
+                    <Expression name="h19"><![CDATA[[HOUR_0_23] == 19]]></Expression>
+                    <Expression name="h20"><![CDATA[[HOUR_0_23] == 20]]></Expression>
+                    <Expression name="h21"><![CDATA[[HOUR_0_23] == 21]]></Expression>
+                    <Expression name="h22"><![CDATA[[HOUR_0_23] == 22]]></Expression>
+                    <Expression name="h23"><![CDATA[[HOUR_0_23] == 23]]></Expression>
+                  </Expressions>
+                  <Compare expression="h18">
+                    <Group name="partner_h18" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h18" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFE2453A" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h18" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_18"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h18" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_18_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h19">
+                    <Group name="partner_h19" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h19" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFF2C230" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h19" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_19"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h19" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_19_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h20">
+                    <Group name="partner_h20" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h20" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF6FD146" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h20" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_12"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h20" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_12_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h21">
+                    <Group name="partner_h21" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h21" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF2FB59E" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h21" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_07"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h21" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_07_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h22">
+                    <Group name="partner_h22" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h22" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFB46BE6" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h22" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_15"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h22" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_15_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Compare expression="h23">
+                    <Group name="partner_h23" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h23" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FF6AA8E0" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h23" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_17"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h23" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_17_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Compare>
+                  <Default>
+                    <Group name="partner_h18" x="0" y="0" width="450" height="450">
+                      <PartDraw name="steps_lit_h18" x="0" y="0" width="450" height="450">
+                        <Variant mode="AMBIENT" target="alpha" value="115"/>
+                        <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                        <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                          <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                          <Stroke color="#FFE2453A" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                        </Arc>
+                      </PartDraw>
+                      <Group name="partner_ball_h18" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                        <Variant mode="AMBIENT" target="alpha" value="0"/>
+                        <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
+                        <PartImage x="0" y="0" width="100" height="100">
+                          <Image resource="ball_18"/>
+                        </PartImage>
+                      </Group>
+                      <PartImage name="partner_amb_h18" x="175" y="274" width="100" height="100" alpha="0">
+                        <Variant mode="AMBIENT" target="alpha" value="255"/>
+                        <Image resource="ball_18_amb"/>
+                      </PartImage>
+                    </Group>
+                  </Default>
+                </Condition>
               </Compare>
               <Default>
-                <Group name="partner_07" x="0" y="0" width="450" height="450">
-                  <Group name="steps_lit_07" x="0" y="0" width="450" height="450">
+                <Group name="partner_h00" x="0" y="0" width="450" height="450">
+                  <PartDraw name="steps_lit_h00" x="0" y="0" width="450" height="450">
                     <Variant mode="AMBIENT" target="alpha" value="115"/>
-                    <PartDraw name="step_07_00" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 100) ? 255 : 0"/>
-                      <Ellipse x="220.4" y="15.4" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_01" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 200) ? 255 : 0"/>
-                      <Ellipse x="241.8" y="16.5" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_02" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 300) ? 255 : 0"/>
-                      <Ellipse x="263.0" y="19.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_03" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 400) ? 255 : 0"/>
-                      <Ellipse x="283.7" y="25.4" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_04" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 500) ? 255 : 0"/>
-                      <Ellipse x="303.8" y="33.1" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_05" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 600) ? 255 : 0"/>
-                      <Ellipse x="322.9" y="42.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_06" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 700) ? 255 : 0"/>
-                      <Ellipse x="340.9" y="54.6" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_07" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 800) ? 255 : 0"/>
-                      <Ellipse x="357.6" y="68.1" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_08" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 900) ? 255 : 0"/>
-                      <Ellipse x="372.7" y="83.2" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_09" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1000) ? 255 : 0"/>
-                      <Ellipse x="386.2" y="99.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_10" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1100) ? 255 : 0"/>
-                      <Ellipse x="397.9" y="117.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_11" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1200) ? 255 : 0"/>
-                      <Ellipse x="407.7" y="137.0" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_12" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1300) ? 255 : 0"/>
-                      <Ellipse x="415.4" y="157.1" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_13" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1400) ? 255 : 0"/>
-                      <Ellipse x="420.9" y="177.8" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_14" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1500) ? 255 : 0"/>
-                      <Ellipse x="424.3" y="199.0" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_15" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1600) ? 255 : 0"/>
-                      <Ellipse x="425.4" y="220.4" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_16" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1700) ? 255 : 0"/>
-                      <Ellipse x="424.3" y="241.8" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_17" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1800) ? 255 : 0"/>
-                      <Ellipse x="420.9" y="263.0" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_18" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 1900) ? 255 : 0"/>
-                      <Ellipse x="415.4" y="283.7" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_19" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2000) ? 255 : 0"/>
-                      <Ellipse x="407.7" y="303.8" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_20" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2100) ? 255 : 0"/>
-                      <Ellipse x="397.9" y="322.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_21" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2200) ? 255 : 0"/>
-                      <Ellipse x="386.2" y="340.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_22" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2300) ? 255 : 0"/>
-                      <Ellipse x="372.7" y="357.6" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_23" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2400) ? 255 : 0"/>
-                      <Ellipse x="357.6" y="372.7" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_24" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2500) ? 255 : 0"/>
-                      <Ellipse x="340.9" y="386.2" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_25" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2600) ? 255 : 0"/>
-                      <Ellipse x="322.9" y="397.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_26" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2700) ? 255 : 0"/>
-                      <Ellipse x="303.8" y="407.7" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_27" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2800) ? 255 : 0"/>
-                      <Ellipse x="283.7" y="415.4" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_28" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 2900) ? 255 : 0"/>
-                      <Ellipse x="263.0" y="420.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_29" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3000) ? 255 : 0"/>
-                      <Ellipse x="241.8" y="424.3" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_30" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3100) ? 255 : 0"/>
-                      <Ellipse x="220.4" y="425.4" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_31" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3200) ? 255 : 0"/>
-                      <Ellipse x="199.0" y="424.3" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_32" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3300) ? 255 : 0"/>
-                      <Ellipse x="177.8" y="420.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_33" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3400) ? 255 : 0"/>
-                      <Ellipse x="157.1" y="415.4" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_34" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3500) ? 255 : 0"/>
-                      <Ellipse x="137.0" y="407.7" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_35" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3600) ? 255 : 0"/>
-                      <Ellipse x="117.9" y="397.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_36" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3700) ? 255 : 0"/>
-                      <Ellipse x="99.9" y="386.2" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_37" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3800) ? 255 : 0"/>
-                      <Ellipse x="83.2" y="372.7" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_38" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 3900) ? 255 : 0"/>
-                      <Ellipse x="68.1" y="357.6" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_39" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4000) ? 255 : 0"/>
-                      <Ellipse x="54.6" y="340.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_40" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4100) ? 255 : 0"/>
-                      <Ellipse x="42.9" y="322.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_41" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4200) ? 255 : 0"/>
-                      <Ellipse x="33.1" y="303.8" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_42" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4300) ? 255 : 0"/>
-                      <Ellipse x="25.4" y="283.7" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_43" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4400) ? 255 : 0"/>
-                      <Ellipse x="19.9" y="263.0" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_44" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4500) ? 255 : 0"/>
-                      <Ellipse x="16.5" y="241.8" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_45" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4600) ? 255 : 0"/>
-                      <Ellipse x="15.4" y="220.4" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_46" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4700) ? 255 : 0"/>
-                      <Ellipse x="16.5" y="199.0" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_47" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4800) ? 255 : 0"/>
-                      <Ellipse x="19.9" y="177.8" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_48" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 4900) ? 255 : 0"/>
-                      <Ellipse x="25.4" y="157.1" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_49" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5000) ? 255 : 0"/>
-                      <Ellipse x="33.1" y="137.0" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_50" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5100) ? 255 : 0"/>
-                      <Ellipse x="42.9" y="117.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_51" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5200) ? 255 : 0"/>
-                      <Ellipse x="54.6" y="99.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_52" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5300) ? 255 : 0"/>
-                      <Ellipse x="68.1" y="83.2" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_53" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5400) ? 255 : 0"/>
-                      <Ellipse x="83.2" y="68.1" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_54" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5500) ? 255 : 0"/>
-                      <Ellipse x="99.9" y="54.6" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_55" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5600) ? 255 : 0"/>
-                      <Ellipse x="117.9" y="42.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_56" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5700) ? 255 : 0"/>
-                      <Ellipse x="137.0" y="33.1" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_57" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5800) ? 255 : 0"/>
-                      <Ellipse x="157.1" y="25.4" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_58" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 5900) ? 255 : 0"/>
-                      <Ellipse x="177.8" y="19.9" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                    <PartDraw name="step_07_59" x="0" y="0" width="450" height="450">
-                      <Transform target="alpha" value="([STEP_PERCENT] * 60 &gt;= 6000) ? 255 : 0"/>
-                      <Ellipse x="199.0" y="16.5" width="9.2" height="9.2">
-                        <Fill color="#FF2FB59E"/>
-                      </Ellipse>
-                    </PartDraw>
-                  </Group>
-                  <Group name="partner_ball_07" x="175" y="276" width="100" height="100" pivotX="0.5" pivotY="0.88">
+                    <Transform target="alpha" value="((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) &gt;= 1 ? 255 : 0"/>
+                    <Arc centerX="225.0" centerY="225.0" width="410" height="410" startAngle="0" endAngle="354.5">
+                      <Transform target="endAngle" value="(floor((([STEP_PERCENT] &gt; 100) ? 100 : [STEP_PERCENT]) * 60 / 100) - 1) * 6.0 + 0.5"/>
+                      <Stroke color="#FFA05CE8" thickness="9.2" cap="ROUND" dashIntervals="0.01 21.4575"/>
+                    </Arc>
+                  </PartDraw>
+                  <Group name="partner_ball_h00" x="175" y="274" width="100" height="100" pivotX="0.5" pivotY="0.88">
                     <Variant mode="AMBIENT" target="alpha" value="0"/>
                     <Transform target="angle" value="(([SECOND_MILLISECOND] % 4) &lt; 2.8) ? 0 : ((([SECOND_MILLISECOND] % 4) &lt; 3.04) ? (-8 * (([SECOND_MILLISECOND] % 4) - 2.8) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.28) ? (-8 + 15 * (([SECOND_MILLISECOND] % 4) - 3.04) / 0.24) : ((([SECOND_MILLISECOND] % 4) &lt; 3.52) ? (7 - 10 * (([SECOND_MILLISECOND] % 4) - 3.28) / 0.24) : (-3 + 3 * (([SECOND_MILLISECOND] % 4) - 3.52) / 0.48))))"/>
                     <PartImage x="0" y="0" width="100" height="100">
-                      <Image resource="ball_07"/>
+                      <Image resource="ball_20"/>
                     </PartImage>
                   </Group>
-                  <PartImage name="partner_amb_07" x="175" y="276" width="100" height="100" alpha="0">
+                  <PartImage name="partner_amb_h00" x="175" y="274" width="100" height="100" alpha="0">
                     <Variant mode="AMBIENT" target="alpha" value="255"/>
-                    <Image resource="ball_07_amb"/>
+                    <Image resource="ball_20_amb"/>
                   </PartImage>
                 </Group>
               </Default>
@@ -5569,83 +4611,83 @@
         </Default>
       </Condition>
     </Group>
-    <ComplicationSlot slotId="1" name="slot_1" x="62" y="204" width="92" height="60" supportedTypes="SHORT_TEXT EMPTY" isCustomizable="TRUE">
+    <ComplicationSlot slotId="1" name="slot_1" x="54" y="196" width="104" height="72" supportedTypes="SHORT_TEXT EMPTY" isCustomizable="TRUE">
       <DefaultProviderPolicy defaultSystemProvider="SUNRISE_SUNSET" defaultSystemProviderType="SHORT_TEXT"/>
-      <BoundingRoundBox x="0" y="0" width="92" height="60" cornerRadius="16"/>
+      <BoundingRoundBox x="0" y="0" width="104" height="72" cornerRadius="18"/>
       <Variant mode="AMBIENT" target="alpha" value="0"/>
       <Complication type="SHORT_TEXT">
-        <Group name="hc" x="0" y="0" width="92" height="60">
+        <Group name="hc" x="0" y="0" width="104" height="72">
           <Transform target="alpha" value="[BATTERY_CHARGING_STATUS] ? 0 : 255"/>
-          <PartImage x="35" y="2" width="22" height="22" tintColor="#FFCFD2DA">
+          <PartImage x="38" y="2" width="28" height="28" tintColor="#FFCFD2DA">
             <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
           </PartImage>
-          <PartText x="0" y="26" width="92" height="24">
+          <PartText x="0" y="34" width="104" height="32">
             <Text align="CENTER" ellipsis="TRUE">
-              <Font family="SYNC_TO_DEVICE" size="17" weight="SEMI_BOLD" color="#FFF2F3F6"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
+              <Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="#FFF2F3F6"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
             </Text>
           </PartText>
         </Group>
       </Complication>
       <Complication type="EMPTY"/>
     </ComplicationSlot>
-    <ComplicationSlot slotId="2" name="slot_2" x="179" y="204" width="92" height="60" supportedTypes="SHORT_TEXT EMPTY" isCustomizable="TRUE">
+    <ComplicationSlot slotId="2" name="slot_2" x="173" y="196" width="104" height="72" supportedTypes="SHORT_TEXT EMPTY" isCustomizable="TRUE">
       <DefaultProviderPolicy defaultSystemProvider="STEP_COUNT" defaultSystemProviderType="SHORT_TEXT"/>
-      <BoundingRoundBox x="0" y="0" width="92" height="60" cornerRadius="16"/>
+      <BoundingRoundBox x="0" y="0" width="104" height="72" cornerRadius="18"/>
       <Variant mode="AMBIENT" target="alpha" value="0"/>
       <Complication type="SHORT_TEXT">
-        <Group name="hc" x="0" y="0" width="92" height="60">
+        <Group name="hc" x="0" y="0" width="104" height="72">
           <Transform target="alpha" value="[BATTERY_CHARGING_STATUS] ? 0 : 255"/>
-          <PartImage x="35" y="2" width="22" height="22" tintColor="#FFCFD2DA">
+          <PartImage x="38" y="2" width="28" height="28" tintColor="#FFCFD2DA">
             <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
           </PartImage>
-          <PartText x="0" y="26" width="92" height="24">
+          <PartText x="0" y="34" width="104" height="32">
             <Text align="CENTER" ellipsis="TRUE">
-              <Font family="SYNC_TO_DEVICE" size="17" weight="SEMI_BOLD" color="#FFF2F3F6"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
+              <Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="#FFF2F3F6"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
             </Text>
           </PartText>
         </Group>
       </Complication>
       <Complication type="EMPTY"/>
     </ComplicationSlot>
-    <ComplicationSlot slotId="3" name="slot_3" x="296" y="204" width="92" height="60" supportedTypes="SHORT_TEXT EMPTY" isCustomizable="TRUE">
+    <ComplicationSlot slotId="3" name="slot_3" x="292" y="196" width="104" height="72" supportedTypes="SHORT_TEXT EMPTY" isCustomizable="TRUE">
       <DefaultProviderPolicy defaultSystemProvider="HEART_RATE" defaultSystemProviderType="SHORT_TEXT"/>
-      <BoundingRoundBox x="0" y="0" width="92" height="60" cornerRadius="16"/>
+      <BoundingRoundBox x="0" y="0" width="104" height="72" cornerRadius="18"/>
       <Variant mode="AMBIENT" target="alpha" value="0"/>
       <Complication type="SHORT_TEXT">
-        <Group name="hc" x="0" y="0" width="92" height="60">
+        <Group name="hc" x="0" y="0" width="104" height="72">
           <Transform target="alpha" value="[BATTERY_CHARGING_STATUS] ? 0 : 255"/>
-          <PartImage x="35" y="2" width="22" height="22" tintColor="#FFCFD2DA">
+          <PartImage x="38" y="2" width="28" height="28" tintColor="#FFCFD2DA">
             <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
           </PartImage>
-          <PartText x="0" y="26" width="92" height="24">
+          <PartText x="0" y="34" width="104" height="32">
             <Text align="CENTER" ellipsis="TRUE">
-              <Font family="SYNC_TO_DEVICE" size="17" weight="SEMI_BOLD" color="#FFF2F3F6"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
+              <Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="#FFF2F3F6"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
             </Text>
           </PartText>
         </Group>
       </Complication>
       <Complication type="EMPTY"/>
     </ComplicationSlot>
-    <ComplicationSlot slotId="4" name="slot_4" x="95" y="378" width="260" height="32" supportedTypes="LONG_TEXT SHORT_TEXT EMPTY" isCustomizable="TRUE">
+    <ComplicationSlot slotId="4" name="slot_4" x="85" y="376" width="280" height="36" supportedTypes="LONG_TEXT SHORT_TEXT EMPTY" isCustomizable="TRUE">
       <DefaultProviderPolicy defaultSystemProvider="NEXT_EVENT" defaultSystemProviderType="LONG_TEXT"/>
-      <BoundingRoundBox x="0" y="0" width="260" height="32" cornerRadius="14"/>
+      <BoundingRoundBox x="0" y="0" width="280" height="36" cornerRadius="16"/>
       <Variant mode="AMBIENT" target="alpha" value="0"/>
       <Complication type="LONG_TEXT">
-        <Group name="hc" x="0" y="0" width="260" height="32">
+        <Group name="hc" x="0" y="0" width="280" height="36">
           <Transform target="alpha" value="[BATTERY_CHARGING_STATUS] ? 0 : 255"/>
-          <PartText x="0" y="4" width="260" height="24">
+          <PartText x="0" y="4" width="280" height="28">
             <Text align="CENTER" ellipsis="TRUE">
-              <Font family="SYNC_TO_DEVICE" size="14" weight="MEDIUM" color="#FFCFD2DA"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
+              <Font family="SYNC_TO_DEVICE" size="17" weight="MEDIUM" color="#FFCFD2DA"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
             </Text>
           </PartText>
         </Group>
       </Complication>
       <Complication type="SHORT_TEXT">
-        <Group name="hc" x="0" y="0" width="260" height="32">
+        <Group name="hc" x="0" y="0" width="280" height="36">
           <Transform target="alpha" value="[BATTERY_CHARGING_STATUS] ? 0 : 255"/>
-          <PartText x="0" y="4" width="260" height="24">
+          <PartText x="0" y="4" width="280" height="28">
             <Text align="CENTER" ellipsis="TRUE">
-              <Font family="SYNC_TO_DEVICE" size="14" weight="MEDIUM" color="#FFCFD2DA"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
+              <Font family="SYNC_TO_DEVICE" size="17" weight="MEDIUM" color="#FFCFD2DA"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
             </Text>
           </PartText>
         </Group>
