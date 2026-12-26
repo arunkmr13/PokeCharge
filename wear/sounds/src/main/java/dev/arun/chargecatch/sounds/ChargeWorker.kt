@@ -37,11 +37,15 @@ class ChargeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
         val state = Session(ctx)
         val now = System.currentTimeMillis()
 
+        if (ActiveFace.isAnother(ctx)) {
+            // Not a PokéCharge session: when its face takes over, it starts fresh, with its sounds.
+            state.end()
+            return standBy(ctx, now + RUN_MS)
+        }
+
         // A gap means the watch was unplugged and plugged in again while this copy was waiting.
         val newSession = !state.active || now - state.lastSeen > GAP_MS
         if (newSession) state.start(now)
-
-        if (ActiveFace.isAnother(ctx)) return standBy(ctx, state, now + RUN_MS)
 
         if (Prefs.screen(ctx) && startScreen(ctx, playCatch = newSession)) return Result.success()
 
@@ -66,14 +70,10 @@ class ChargeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
     }
 
     /** Stay out of the way until the PokéCharge face is chosen or the watch is unplugged. */
-    private suspend fun standBy(ctx: Context, state: Session, deadline: Long): Result {
+    private suspend fun standBy(ctx: Context, deadline: Long): Result {
         while (System.currentTimeMillis() < deadline) {
             val b = battery(ctx) ?: break
-            state.lastSeen = System.currentTimeMillis()
-            if (!b.charging) {
-                state.end()
-                break
-            }
+            if (!b.charging) break
             delay(CHECK_MS)
             if (!ActiveFace.isAnother(ctx)) break
         }
