@@ -52,6 +52,7 @@ class MainActivity : Activity() {
     private fun refresh() {
         val lines = mutableListOf<String>()
         if (!ChargeOverlay.allowed(this)) lines += getString(R.string.need_permission)
+        if (ActiveFace.allowed(this)) lines += getString(R.string.face_only)
         lines += Sfx.mutedReason(this) ?: "Sounds ready"
         findViewById<TextView>(R.id.status).text = lines.joinToString("\n\n")
         findViewById<Button>(R.id.preview).isEnabled = ChargeOverlay.allowed(this)

@@ -69,6 +69,14 @@ $ADB shell dumpsys deviceidle whitelist +dev.arun.chargecatch.sounds
 
 Repeat them only if you uninstall the Companion.
 
+**Optional, personal build only:** show the charging screen and sounds only when the PokéCharge face is active, so other faces can show their own.
+
+```bash
+$ADB shell pm grant dev.arun.chargecatch.sounds android.permission.DUMP
+```
+
+This lets the Companion read the watch's system diagnostics, so the public build doesn't include it. To undo it, run the same command with `revoke` in place of `grant`.
+
 **On the watch:**
 - Long-press the face and pick **PokéCharge**. After an update, pick another face and then PokéCharge again to load the new version.
 - Open **PokéCharge Companion** once and tap **Preview screen** to check it.

@@ -23,6 +23,9 @@ import kotlinx.coroutines.withContext
  *   adds the overlay, then hands the session to ChargeService, which plays the sounds,
  *   keeps the screen updated and queues the next session when the watch is unplugged.
  *
+ * Another watch face is active (personal build, see ActiveFace):
+ *   shows and plays nothing, and checks every 30 s in case the face changes.
+ *
  * Otherwise (sounds only):
  *   plays the catch sound once per session, checks the battery every 30 s for up to ~9 min,
  *   then hands over to a fresh copy of itself while still charging.
@@ -37,6 +40,8 @@ class ChargeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
         // A gap means the watch was unplugged and plugged in again while this copy was waiting.
         val newSession = !state.active || now - state.lastSeen > GAP_MS
         if (newSession) state.start(now)
+
+        if (ActiveFace.isAnother(ctx)) return standBy(ctx, state, now + RUN_MS)
 
         if (Prefs.screen(ctx) && startScreen(ctx, playCatch = newSession)) return Result.success()
 
@@ -55,6 +60,22 @@ class ChargeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
                 Sfx.playCaught(ctx)
             }
             delay(CHECK_MS)
+        }
+        schedule(ctx, ExistingWorkPolicy.APPEND_OR_REPLACE)
+        return Result.success()
+    }
+
+    /** Stay out of the way until the PokéCharge face is chosen or the watch is unplugged. */
+    private suspend fun standBy(ctx: Context, state: Session, deadline: Long): Result {
+        while (System.currentTimeMillis() < deadline) {
+            val b = battery(ctx) ?: break
+            state.lastSeen = System.currentTimeMillis()
+            if (!b.charging) {
+                state.end()
+                break
+            }
+            delay(CHECK_MS)
+            if (!ActiveFace.isAnother(ctx)) break
         }
         schedule(ctx, ExistingWorkPolicy.APPEND_OR_REPLACE)
         return Result.success()

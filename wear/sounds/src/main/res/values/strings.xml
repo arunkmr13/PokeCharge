@@ -10,5 +10,6 @@
     <string name="channel_name">Charging screen</string>
     <string name="notif_text">Showing the charging screen</string>
     <string name="need_permission">Charging screen needs one-time setup. On your Mac run:\nadb shell appops set dev.arun.chargecatch.sounds SYSTEM_ALERT_WINDOW allow\nadb shell appops set dev.arun.chargecatch.sounds TURN_SCREEN_ON allow</string>
+    <string name="face_only">Only appears with the PokéCharge face</string>
     <string name="note">Shows PokéCharge the whole time the watch is on the charger and closes when you lift it off. Tap to brighten after dimming; tap again to go back to the watch face. Sounds stay quiet in Do Not Disturb, Bedtime mode and vibrate/mute.</string>
 </resources>

@@ -86,7 +86,9 @@ class ChargeService : Service() {
         }
         if ((pct >= 100 || status == BatteryManager.BATTERY_STATUS_FULL) && !session.caughtPlayed) {
             session.caughtPlayed = true
-            scope.launch { Sfx.playCaught(this@ChargeService) }
+            scope.launch {
+                if (!ActiveFace.isAnother(this@ChargeService)) Sfx.playCaught(this@ChargeService)
+            }
         }
     }
 
